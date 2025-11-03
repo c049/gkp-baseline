@@ -1,0 +1,19 @@
+experiment:
+  seed: 1234
+  output_dir: out
+
+gkp:
+  logical: "0"
+  cutoff: 80
+  delta: 0.25
+  grid_range: 5
+
+analysis:
+  displacement_sigma: [0.0, 0.05, 0.1, 0.15, 0.2, 0.25]
+  monte_carlo: 64
+
+rb:
+  displacement_std: 0.08
+  rotation_std: 0.04
+  sequence_lengths: [1, 2, 4, 8, 12, 16]
+  sample_size: 64
